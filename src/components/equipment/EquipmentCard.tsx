@@ -28,26 +28,38 @@ export function EquipmentCard({ item }: { item: Equipment }) {
         </div>
       </Link>
 
-      <div className="flex flex-1 flex-col gap-2 p-4">
+      <div className="flex flex-1 flex-col gap-3 p-5">
         <span className="text-xs font-semibold uppercase tracking-wide text-pp-yellow">
           {item.category}
         </span>
-        <Link to={`/alat-berat/${item.id}`}>
-          <h3 className="font-heading text-lg font-bold leading-tight text-charcoal hover:text-pp-yellow">
-            {item.name}
-          </h3>
-        </Link>
-        <p className="text-sm text-steel-gray">
-          {[item.brand, item.model].filter(Boolean).join(' • ') || 'Merek & model belum diisi'}
-        </p>
-        {item.description && (
-          <p className="line-clamp-2 text-sm text-steel-gray/90">{item.description}</p>
+
+        <div className="space-y-1.5">
+          <Link to={`/alat-berat/${item.id}`}>
+            <h3 className="font-heading text-lg font-bold leading-snug text-charcoal hover:text-pp-yellow">
+              {item.name}
+            </h3>
+          </Link>
+          <p className="text-sm text-steel-gray">
+            {[item.brand, item.model].filter(Boolean).join(' • ') || 'Merek & model belum diisi'}
+          </p>
+        </div>
+
+        {item.capacity && (
+          <p className="text-sm text-steel-gray">
+            <span className="font-medium text-charcoal">Kapasitas:</span> {item.capacity}
+          </p>
         )}
 
-        <div className="mt-auto flex items-center gap-2 pt-3">
+        {item.description && (
+          <p className="line-clamp-2 text-sm leading-relaxed text-steel-gray/90">
+            {item.description}
+          </p>
+        )}
+
+        <div className="mt-auto flex items-center gap-2 pt-4">
           <Link
             to={`/alat-berat/${item.id}`}
-            className="flex-1 rounded-md border border-charcoal/20 px-3 py-2 text-center text-sm font-medium text-charcoal hover:bg-charcoal hover:text-off-white"
+            className="flex-1 rounded-md border border-charcoal/20 px-3 py-2.5 text-center text-sm font-medium text-charcoal hover:bg-charcoal hover:text-off-white"
           >
             Lihat Detail
           </Link>
@@ -58,7 +70,7 @@ export function EquipmentCard({ item }: { item: Equipment }) {
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-1.5 rounded-md bg-success-green px-3 py-2 text-sm font-semibold text-white"
+              className="flex items-center justify-center gap-1.5 rounded-md bg-success-green px-3 py-2.5 text-sm font-semibold text-white"
             >
               <MessageCircle size={15} />
               WA
@@ -68,7 +80,7 @@ export function EquipmentCard({ item }: { item: Equipment }) {
               type="button"
               disabled
               title="Unit sedang tidak tersedia"
-              className="flex cursor-not-allowed items-center justify-center gap-1.5 rounded-md bg-steel-gray/30 px-3 py-2 text-sm font-semibold text-steel-gray"
+              className="flex cursor-not-allowed items-center justify-center gap-1.5 rounded-md bg-steel-gray/30 px-3 py-2.5 text-sm font-semibold text-steel-gray"
             >
               <MessageCircle size={15} />
               WA
