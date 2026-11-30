@@ -13,7 +13,7 @@ export default {
         'danger-red': '#DC2626',
       },
       fontFamily: {
-        heading: ['"Space Grotesk"', 'sans-serif'],
+        heading: ['"Barlow Condensed"', 'sans-serif'],
         industrial: ['"Barlow Condensed"', 'sans-serif'],
         body: ['Inter', '"Manrope"', 'sans-serif'],
       },
