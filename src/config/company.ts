@@ -14,7 +14,7 @@ export const COMPANY = {
   tagline: 'POWERING EVERY PROJECT.',
 
   // Format internasional TANPA tanda plus/spasi/strip, contoh: 6281234567890
-  whatsappNumber: '6283891235144',
+  whatsappNumber: '6288214607302',
 
   email: 'putraperintis@gmail.com',
   address: 'Jl. Kp. Rancamalang, Kadu Sirung, Kec. Pagedangan, Kabupaten Tangerang, Banten 15336',
